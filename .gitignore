@@ -1,0 +1,11 @@
+node_modules/
+dist/
+release/
+.playwright-cli/
+test-results/
+playwright-report/
+.DS_Store
+.datasets/
+/copc-trace-*.json
+/docs/benchmark/dive-*mib.json
+/docs/benchmark/summary.json
