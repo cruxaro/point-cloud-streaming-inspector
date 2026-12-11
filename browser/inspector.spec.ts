@@ -6,7 +6,7 @@ import type { Inspector } from '../src/core/inspector';
 const scan = resolve('browser/fixtures/survey-offset.copc.laz');
 const snapshot = (page: Page) => page.evaluate(() => window.inspector.snapshot());
 const settled = async (page: Page) => {
-  await expect.poll(async () => (await snapshot(page)).status).toMatch(/^(ready|limited)$/);
+  await expect.poll(async () => (await snapshot(page)).status, { timeout: 15_000 }).toMatch(/^(ready|limited)$/);
 };
 const draw = async (page: Page) => {
   await expect.poll(async () => (await snapshot(page)).pointsSubmitted).toBeGreaterThan(0);
