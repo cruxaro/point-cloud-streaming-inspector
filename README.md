@@ -8,10 +8,10 @@ Inspect why a local point-cloud scan stays coarse as you move through it. See wh
 
 ## Run
 
-You need Git, Node.js 22.12 or newer with npm, and a browser with WebGL2 enabled.
+You need Git, GitHub CLI, Node.js 22.12 or newer with npm, and a browser with WebGL2 enabled. Sign in to GitHub CLI with access to the private repository.
 
 ```sh
-git clone https://github.com/orivstelq/point-cloud-streaming-inspector.git
+gh repo clone cruxaro/point-cloud-streaming-inspector
 cd point-cloud-streaming-inspector
 npm ci
 npm run build
